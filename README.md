@@ -25,6 +25,7 @@ In this step, we'll create an AWS CodePipeline to automate the continuous integr
 - In the build stage, select "AWS CodeBuild" as the build provider.
 - Create a new CodeBuild project by clicking on the "Create project" button.
 - Configure the CodeBuild project with the necessary settings for your Python application, such as the build environment,  build commands, and artifacts.
+
 - Save the CodeBuild project and go back to CodePipeline.
 - Continue configuring the pipeline stages, such as deploying your application using AWS Elastic Beanstalk or any other suitable deployment option.
 - Review the pipeline configuration and click on the "Create pipeline" button to create your AWS CodePipeline.
